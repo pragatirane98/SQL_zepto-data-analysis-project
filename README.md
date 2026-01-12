@@ -1,0 +1,2 @@
+# SQL_zepto-data-analysis-project
+This is e-commerce inventory dataset scraped from Zepto — one of India’s fastest-growing quick-commerce startups. This project simulates real analyst workflows, from raw data exploration to business-focused data analysis.
